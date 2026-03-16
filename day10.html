@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus</title>
+</head>
+<body>
+    <header>
+        <h1>Tech-Nexus</h1>
+        <p>Symposium</p>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#speakers">Speakers</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>About the Event</h2>
+            <p>Join us for three days of innovation, workshops, and competitions. Tech-Nexus brings together the brightest minds from colleges across the country to showcase their skills in AI, Web Dev, and Cybersecurity.</p>
+        </section>
+
+        <hr>
+
+        <section id="schedule">
+            <h2>Event Schedule</h2>
+            <table border="1" width="100%" cellpadding="10">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Day 1</th>
+                        <th>Day 2</th>
+                        <th>Day 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>09:00 AM</td>
+                        <td>Opening Ceremony</td>
+                        <td>Workshop: AI Basics</td>
+                        <td>Hackathon Kickoff</td>
+                    </tr>
+                    <tr>
+                        <td>11:30 AM</td>
+                        <td>Keynote Speech</td>
+                        <td>Coding Challenge</td>
+                        <td>Hackathon Continues</td>
+                    </tr>
+                    <tr>
+                        <td>02:00 PM</td>
+                        <td>Paper Presentation</td>
+                        <td>Guest Lecture</td>
+                        <td>Prize Distribution</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="speakers">
+            <h2>Featured Speakers</h2>
+            <article>
+                <h3>Dr. Alan Turing Jr.</h3>
+                <p>Expert in Quantum Computing. <img src="images/profile.png" alt="Dr. Alan" width="100"></p>
+            </article>
+            <article>
+                <h3>Ms. Ada Lovelace II</h3>
+                <p>Pioneer in Algorithm Design. <img src="images/profile.png" alt="Ms. Ada" width="100"></p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="register">
+            <h2>Registration Form</h2>
+            <form>
+                <p>
+                    <label for="student_name">Full Name:</label><br>
+                    <input type="text" id="student_name" name="student_name" required>
+                </p>
+                <p>
+                    <label for="college">College Name:</label><br>
+                    <input type="text" id="college" name="college" required>
+                </p>
+                <p>
+                    <label for="event_select">Select Event:</label><br>
+                    <select id="event_select" name="event_select">
+                        <option value="hack">Hackathon</option>
+                        <option value="pres">Paper Presentation</option>
+                        <option value="code">Coding Challenge</option>
+                    </select>
+                </p>
+                <button type="submit">Complete Registration</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Find Us</h2>
+            <p>Venue: Quantumnique Campus</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15551.487103367123!2d80.20393245!3d12.980004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d804b4070a9%3A0xe96c429e3a67732d!2sGuindy%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1710123456789!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </section>
+    </main>
+</body>
+</html>
